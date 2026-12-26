@@ -38,3 +38,7 @@ No analytics or accounts are built in. Local file tools process only the paths y
 ## Development
 
 Run the validation commands above before submitting changes. GitHub Actions runs these checks on pushes and pull requests. See the workflow for the reproducible toolchain. A successful workflow verifies the tested paths; manual audio-device behavior is documented separately.
+
+## paid_cents
+
+Track partial invoice payments, tax and remaining balances in integer cents. Append invoices to a local JSON Lines ledger.
